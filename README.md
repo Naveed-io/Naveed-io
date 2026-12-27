@@ -7,7 +7,7 @@
 I enjoy turning ideas into practical, thoughtfully designed software.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naveed-syed-13231729b)
-[![GitHub](https://img.shields.io/badge/GitHub-Explore_my_work-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Naveed-io?tab=repositories)
+[Explore my repositories](https://github.com/Naveed-io?tab=repositories)
 
 </div>
 
