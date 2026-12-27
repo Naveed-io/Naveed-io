@@ -36,6 +36,7 @@ I'm a final-year engineering student interested in building useful AI applicatio
 | **NEXORA AI** · In development | A multilingual Windows desktop AI companion exploring voice interaction, local and cloud intelligence, and permission-controlled automation. |
 | [**File-Sharing-App**](https://github.com/Naveed-io/File-Sharing-App) | Python file-sharing project. |
 | [**Techvistra26**](https://github.com/samuelscriptz/Techvistra26) | College event project developed collaboratively using TypeScript. |
+| [**Algorithm Auction Event**](https://github.com/Yaswanth-109/Algorithm_Auction_Event) | College event collaboration for team auctions and competitive programming. |
 
 I also collaborate on college event projects, including prompt-focused and algorithm-related activities. I value clean code, practical user experiences, and transparent project documentation.
 
